@@ -5,3 +5,8 @@ openXDA is an extensible platform that automatically processes and analyzes even
 openXDA incorporates configurable logic to detect faults and determine fault location as well as to perform additional disturbance analytics. As seen in the figure below, this logic includes tests to both detect the fault and fault-distance as well as test to validate that the results are valid.
 ![XDA Overview](http://gridprotectionalliance.org/images/products/openXDA2.png)
 Importantly, openXDA provides an open and easily accessible "data layer" for disturbance and trending data collected by DFRs and PQ monitors. For example, GPA's openSEE leverages the openXDA data layer.
+
+## Contents
+* [Benefits](Benefits)
+* [Installation](Installation Intro)
+* [Configuration](Configuration)

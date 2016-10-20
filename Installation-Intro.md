@@ -16,8 +16,7 @@
     * Mixed mode authentication must be enabled on the SQL Server.
 
 ## Installation Steps
-* [Download the installer](Installation Download)
-* [Run the installer](Installation Walkthrough)
+* [Download and run the installer](Installation Walkthrough)
 
-## Next Steps
+## Other Steps
 * [Configuring openXDA](Configuration Intro)

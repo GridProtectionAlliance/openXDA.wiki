@@ -1,4 +1,6 @@
 ## Load Test Data Configuration to openXDA
+If this is your first time using openXDA and you don't have any data or devices to configure it to, there is test data available to use to get a feel for how the programs works.
+
 1. Download and extract the XDATestData.zip file from the openXDA [releases](https://github.com/GridProtectionAlliance/openXDA/releases) page.
 * Copy the file "DeviceDefinitions.xml" from the XDATestData folder to the openXDA install folder. This is typically `C:\Program Files\openXDA`.  
 ![](http://gridprotectionalliance.org/images/products/openXDA/openXDATestData1.png)  

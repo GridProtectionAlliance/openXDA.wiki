@@ -25,4 +25,5 @@
 ![](http://gridprotectionalliance.org/images/products/openXDA/openXDAinstall9.png)
 
 ## Next Steps
+[Using the test data](Configuration Test Data)
 [Configuring openXDA](Configuration)

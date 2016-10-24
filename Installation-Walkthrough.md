@@ -1,6 +1,6 @@
 ## Download the installer
-1. Go to the [releases](https://github.com/GridProtectionAlliance/openXDA/releases) page and download the latest version of the installer. The installer can be used to upgrade an existing version of openXDA and configuration will be preserved across installations.
-2. Download the test data also if this is a new installation. 
+1. Go to the [releases](https://github.com/GridProtectionAlliance/openXDA/releases) page and download the latest version of the installer by clicking the openXDA.Installs.zip link. The installer can be used for new installations or to upgrade an existing version of openXDA. For upgrades, configuration will be preserved across installations.
+2. If this is a new installation, download the test data by clicking on the XDATestData.zip link. 
 3. Extract the zip files into a folder of your choice.
 
 ## Running the installer

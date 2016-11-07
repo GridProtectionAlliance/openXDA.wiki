@@ -11,7 +11,7 @@
 * openHistorian 2.0
 * .NET 3.5 SP1 (required by SQL Server 2012).
 * .NET 4.6.
-* SQL Server 2008 with management tools.
+* SQL Server 2012 with management tools.
     * Free Express version is fine, but has a 10 GB limit.
     * Mixed mode authentication must be enabled on the SQL Server.
 

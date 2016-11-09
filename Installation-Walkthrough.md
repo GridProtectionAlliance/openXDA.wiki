@@ -26,4 +26,4 @@
 
 ## Next Steps
 * [Using the test data](Configuration Test Data)
-* [Configuring openXDA](Configuration)
+* [Configuring openXDA](Configuration Intro)

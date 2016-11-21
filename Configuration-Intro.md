@@ -1,3 +1,5 @@
+There are 2 main areas of configuration: [device configuration](#device-configuration) for openXDA and [user and dashboard configuration](#pq-dashboard-configuration) for the PQ Dashboard.
+
 ### Device Configuration
 The openXDA database needs to be configured with information on the devices that provide it data. 
 The steps to do this are:
@@ -8,3 +10,6 @@ The steps to do this are:
  * Manually creating the DeviceDefinitions.xml file. Check out the example xml files for      [DFRs](https://raw.githubusercontent.com/GridProtectionAlliance/openXDA/master/Source/Documentation/Device%20Definitions%20Examples%20%26%20Templates/DeviceDefinitionsExample-DFR.xml) and [PQ Monitors and Relays](https://raw.githubusercontent.com/GridProtectionAlliance/openXDA/master/Source/Documentation/Device%20Definitions%20Examples%20%26%20Templates/DeviceDefinitionsExample-PQ.xml) to see what fields are necessary.
 * Save the DeviceDefinitions.xml file in the folder where openXDA is installed. (rename the existing file or replace it)
 * To configure the database from the DeviceDefinitions.xml file, run the ldconfig.bat script included with openXDA and found in the folder where openXDA is installed.
+
+### Use Configuration and Dashboard Configuration
+Directions on how to configure the PQ Dashboard are in the [PQ Dashboard Wiki](https://github.com/GridProtectionAlliance/PQDashboard/wiki/User%20and%20Dashboard%20Configuration)

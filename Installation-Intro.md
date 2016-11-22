@@ -13,7 +13,7 @@
 * .NET 4.6.
 * SQL Server 2012 with management tools.
     * Free Express version is fine, but has a 10 GB limit.
-    * Mixed mode authentication must be enabled on the SQL Server.
+    * [Mixed mode authentication](https://msdn.microsoft.com/en-us/library/ms188670(v=sql.110).aspx) must be enabled on the SQL Server.
 
 ## Installation Steps
 * [Download and run the installer](Installation Walkthrough)

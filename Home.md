@@ -9,5 +9,5 @@ Importantly, openXDA provides an open and easily accessible "data layer" for dis
 
 ## Contents
 * [Benefits](Benefits)
-* [Installation](Installation Intro)
-* [Configuring with the test data](Configuration Test Data)
+* [Installation](Installation-Intro)
+* [Configuring with the test data](Configuration-Test-Data)

@@ -16,7 +16,7 @@
     * [Mixed mode authentication](https://msdn.microsoft.com/en-us/library/ms188670(v=sql.110).aspx) must be enabled on the SQL Server.
 
 ## Installation Steps
-* [Download and run the installer](Installation Walkthrough)
+* [Download and run the installer](Installation-Walkthrough)
 
 ## Other Steps
-* [Configuring openXDA](Configuration Intro)
+* [Configuring openXDA](Configuration-Intro)
